@@ -1,0 +1,22 @@
+# Logs
+logs
+*.log
+
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build folders
+dist/
+build/
+
+# Environment files
+frontend/.env
+backend/.env
+
+# OS / Editor files
+.DS_Store
+.vscode/
+*.suo
+*.sw?
